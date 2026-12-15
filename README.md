@@ -32,43 +32,43 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-11 by Central Bank of Azerbaijan — 38 rates. Updated 2026-12-11.</summary>
+<summary>Table as text: published 2026-12-14 by Central Bank of Azerbaijan — 38 rates. Updated 2026-12-15.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AED | AZN | reference | 0.4628 |
-| AUD | AZN | reference | 1.1041 |
+| AUD | AZN | reference | 1.1076 |
 | BYN | AZN | reference | 0.5672 |
-| CAD | AZN | reference | 1.1801 |
-| CHF | AZN | reference | 1.9659 |
+| CAD | AZN | reference | 1.182 |
+| CHF | AZN | reference | 1.9692 |
 | CNY | AZN | reference | 0.2544 |
-| CZK | AZN | reference | 0.0747 |
-| DKK | AZN | reference | 0.245 |
-| EUR | AZN | reference | 1.8315 |
-| GBP | AZN | reference | 2.1939 |
-| GEL | AZN | reference | 0.6579 |
+| CZK | AZN | reference | 0.0749 |
+| DKK | AZN | reference | 0.2453 |
+| EUR | AZN | reference | 1.8335 |
+| GBP | AZN | reference | 2.1963 |
+| GEL | AZN | reference | 0.6572 |
 | HKD | AZN | reference | 0.2171 |
-| HUF | AZN | reference | 0.004959 |
-| ILS | AZN | reference | 0.5117 |
+| HUF | AZN | reference | 0.004985 |
+| ILS | AZN | reference | 0.5123 |
 | INR | AZN | reference | 0.0184 |
-| JPY | AZN | reference | 0.010516 |
+| JPY | AZN | reference | 0.010531 |
 | KGS | AZN | reference | 0.0194 |
-| KRW | AZN | reference | 0.001278 |
-| KWD | AZN | reference | 5.409 |
-| KZT | AZN | reference | 0.003631 |
-| MDL | AZN | reference | 0.0921 |
-| NOK | AZN | reference | 0.1707 |
-| NZD | AZN | reference | 0.9102 |
+| KRW | AZN | reference | 0.001285 |
+| KWD | AZN | reference | 5.4042 |
+| KZT | AZN | reference | 0.003602 |
+| MDL | AZN | reference | 0.0915 |
+| NOK | AZN | reference | 0.1705 |
+| NZD | AZN | reference | 0.9143 |
 | PKR | AZN | reference | 0.006121 |
-| PLN | AZN | reference | 0.408 |
+| PLN | AZN | reference | 0.4106 |
 | QAR | AZN | reference | 0.4663 |
-| RON | AZN | reference | 0.3424 |
+| RON | AZN | reference | 0.343 |
 | RSD | AZN | reference | 0.0156 |
-| RUB | AZN | reference | 0.020635 |
+| RUB | AZN | reference | 0.020539 |
 | SAR | AZN | reference | 0.4528 |
-| SDR | AZN | reference | 2.2739 |
-| SEK | AZN | reference | 0.1621 |
-| SGD | AZN | reference | 1.3094 |
+| SDR | AZN | reference | 2.2703 |
+| SEK | AZN | reference | 0.1626 |
+| SGD | AZN | reference | 1.3105 |
 | TMT | AZN | reference | 0.4857 |
 | TRY | AZN | reference | 0.0332 |
 | UAH | AZN | reference | 0.0376 |
